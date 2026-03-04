@@ -1,0 +1,75 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+.env
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Data files
+# =========================
+data/uploaded_docs/*
+!data/uploaded_docs/.gitkeep
+
+data/vector_store/*
+!data/vector_store/.gitkeep
+
+data/sparse_index/*
+!data/sparse_index/.gitkeep
+
+# =========================
+# FAISS files
+# =========================
+*.faiss
+*.index
+
+# =========================
+# Large model files
+# =========================
+*.bin
+*.pt
+*.onnx
+
+# =========================
+# Secrets
+# =========================
+.env
+
+# =========================
+# Streamlit cache
+# =========================
+.streamlit/
+
+# =========================
+# Test artifacts
+# =========================
+.pytest_cache/
+coverage/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints

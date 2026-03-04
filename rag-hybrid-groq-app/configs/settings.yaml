@@ -1,0 +1,18 @@
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 150
+
+retrieval:
+  dense_k: 8
+  sparse_k: 8
+  hybrid_k: 10
+  mmr_lambda: 0.7
+
+reranker:
+  top_k: 5
+
+generation:
+  temperature: 0.2
+  max_tokens: 512

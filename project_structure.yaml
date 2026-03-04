@@ -1,0 +1,71 @@
+rag-hybrid-groq-app:
+
+  app:
+
+    __init__.py: ""
+
+    main.py: ""
+
+    api:
+      __init__.py: ""
+      routes.py: ""
+
+    core:
+      config.py: ""
+      groq_client.py: ""
+
+    ingestion:
+      document_loader.py: ""
+      text_splitter.py: ""
+      embedding_model.py: ""
+      vector_store.py: ""
+      sparse_index.py: ""
+      hybrid_index.py: ""
+
+    retrieval:
+      dense_retriever.py: ""
+      sparse_retriever.py: ""
+      hybrid_retriever.py: ""
+      mmr_retriever.py: ""
+
+    reranker:
+      llm_reranker.py: ""
+      rerank_prompt.py: ""
+
+    generation:
+      rag_pipeline.py: ""
+      response_generator.py: ""
+      prompts.py: ""
+
+    utils:
+      file_utils.py: ""
+      logger.py: ""
+
+  ui:
+    app.py: ""
+
+    components:
+      upload.py: ""
+      chat.py: ""
+      sidebar.py: ""
+
+  data:
+    uploaded_docs: {}
+    vector_store: {}
+    sparse_index: {}
+
+  configs:
+    settings.yaml: ""
+
+  scripts:
+    build_index.py: ""
+    run_app.py: ""
+
+  tests:
+    test_retrieval.py: ""
+    test_reranker.py: ""
+    test_pipeline.py: ""
+
+  requirements.txt: ""
+  README.md: ""
+  .env: ""
